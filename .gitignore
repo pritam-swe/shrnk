@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Environment variables (keep the example template tracked)
+.env
+.env.*
+!.env.example
+
+# Build & TypeScript cache
+dist/
+build/
+*.tsbuildinfo
+
+# Logs & runtime files
+logs/
+*.log
+npm-debug.log*
+bun-debug.log*
+*.pid
+
+# Test coverage
+coverage/
+
+# Local SQLite database files (handy if you prototype with SQLite)
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
